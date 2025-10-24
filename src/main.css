@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================
+   CUSTOM STYLE ZA COUTURE
+============================ */
+
+/* Font */
+.font-playfair {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Palet warna */
+.bg-cream { background-color: #df9fb0; }     /* Cream Pink */
+.bg-pink-soft { background-color: #f7e3e3; } /* Soft Pink */
+.bg-brownie { background-color: #d8b7a3; }   /* Brownie */
+.text-brownie { color: #5a3e36; }            /* Teks coklat tua */
+.text-pink { color: #d88c9a; }               /* Teks pink elegan */
+
+/* Tombol custom */
+.btn-gold {
+  @apply px-6 py-3 rounded-lg shadow transition duration-300 font-semibold;
+  background-color: #d8b7a3; 
+  color: #fff;
+}
+.btn-gold:hover {
+  background-color: #f7e3e3;
+  color: #55372e;
+}
